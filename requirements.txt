@@ -1,0 +1,12 @@
+# 코드의 import 문 기준 목록 (버전 미고정)
+# Jetson 에서는 OpenCV·PyQt5 를 apt 로 설치 → install_jetson.sh 참고
+PyQt5
+opencv-python
+numpy
+dlib
+imutils
+scikit-learn
+colormath
+skin-tone-classifier
+easyocr
+rapidfuzz

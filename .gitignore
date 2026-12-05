@@ -1,0 +1,18 @@
+# Python 실행 캐시
+__pycache__/
+*.py[cod]
+
+# 가상환경 / IDE
+.venv/
+venv/
+.idea/
+.vscode/
+
+# 실행 중 생성되는 로그·디버그 이미지
+logs/
+*.log
+error_image.jpg
+dlib_error.jpg
+
+# 배포용 묶음 파일 (저장소 내용과 중복)
+*.zip
