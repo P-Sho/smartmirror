@@ -3,9 +3,9 @@
 거울 앞에서 얼굴을 촬영하면 **퍼스널컬러·피부 호수·피부타입**을 분석해 맞는 화장품을 추천하고,
 들고 있는 화장품 라벨을 비추면 **OCR로 제품을 찾아** 정보를 보여주는 Jetson 기반 키오스크 앱입니다.
 
-<!-- TODO: 시연 GIF 를 docs/demo.gif 로 넣고 아래 주석을 해제
-![시연](docs/demo.gif)
--->
+[![소개 영상 (2025 대만 이노테크 엑스포)](https://img.youtube.com/vi/yZlCFaUr7ds/hqdefault.jpg)](https://youtu.be/yZlCFaUr7ds)
+
+▶ 이미지를 누르면 소개 영상(YouTube)이 열립니다.
 
 ## 수상
 - 2026 말레이시아 국제 발명·혁신·기술 경진대회 (MINDS) **은상**
